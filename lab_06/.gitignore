@@ -38,3 +38,6 @@ yarn-error.log*
 
 /cypress
 /cypress.config.ts
+/e2e
+/playwright.config.ts
+/tsconfig.e2e.json
